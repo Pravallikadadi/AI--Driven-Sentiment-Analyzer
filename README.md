@@ -161,9 +161,9 @@ text
 
 ## 🙋 Author
 
-**Your Name**
-Internship Project — [Company Name]
-[your.email@example.com]
+Dadi Pravallika
+Internship Project 
+[pravallikadadi2005@gmail.com]
 
 ---
 
